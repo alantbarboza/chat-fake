@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    overflow: hidden;
+}
+.avatar--top--bar {
+    width: 40px;
+    height: 40px;
+}
+
+.avatar--left--bar {
+    width: 48px;
+    height: 48px;
+}
+
+.left--bar {
+    border: 0.5px solid #D9DCE0;
+}
+
+.menu {
+    height: 70px;
+}
+
+.search {
+    padding-right: 20px;
+}
+
+.div--search {
+    border-radius: 25px;
+    padding: 10px;
+    width: 100%;
+}
+
+.div--search input {
+    border: 0;
+    background: transparent;
+    outline: 0;
+    flex-grow: 1;
+    color: #707991;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.font--family {
+    font-family: 'Inter', sans-serif;
+}
+
+.background--white {
+    background-color: white;
+}
+
+.background--green {
+    background-color: #78E378;
+}
+
+.background--light--grey {
+    background-color: #F5F5F5;
+}
+
+.font--size--16 {
+    font-size: 16px;
+}
+
+.font--size--14 {
+    font-size: 14px;
+}
+
+.font--weight--bold {
+    font-weight: bold;
+}
+
+.quantity--messages {
+    width: 18px;
+    height: 18px;
+}
+
+.area--contact {
+    height: 72px;
+    padding-left: 5px;
+    padding-right: 10px;
+    cursor: pointer;
+}
+
+.infos--contact {
+    gap: 5px;
+}
+
+.div--contacts {
+    margin-top: 10px;
+}
+
+.last--message {
+    font-family: 'Inter', sans-serif;
+    font-weight: normal;
+    color: #707991;
+    font-size: 14px;
+}
+
+.hour--last--message {
+    font-family: 'Inter', sans-serif;
+    font-weight: normal;
+    color: #707991;
+    font-size: 12px;
+}
+
+.quantity--not--viewed--messages {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-family: 'Inter', sans-serif;
+    color: white;
+}
+
+.div--last--messages--info {
+    gap: 5px;
+}
+
+.side--bar {
+    height: 60px;
+    width: 100%;
+    border-bottom: 0.5px solid #D9DCE0;
+    gap: 10px;
+}
+
+.contact--name {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contact--status {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #707991;
+}
+
+.div--sidebar--icons {
+    padding-right: 20px;
+    gap: 30px;
+}
+
+.background--messages {
+    background-image: url('../images/background.png');
+    height: 100%;
+    width: 100%;
+}
+
+.div--container--messages {
+    padding-bottom: 20px;
+    padding-left: 200px;
+    padding-right: 200px;
+    overflow-y: auto;
+    height: calc(90vh - 130px);
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.div--container--messages::-webkit-scrollbar {
+    display: none;
+}
+
+.date--chat {
+    width: 71px;
+    height: 28px;
+    border-radius: 15px;
+    background: #3d70b86b;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: white;
+}
+
+.message {
+    padding: 10px;
+    border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    max-width: 400px;
+    gap: 5px;
+}
+
+.other {
+    background-color: white;
+}
+
+.you {
+    background-color: #78E378;
+}
+
+.infos--message {
+    gap: 5px;
+}
+
+.div--messages {
+    gap: 10px;
+}
+
+.div--text--field {
+    height: 56px;
+    border-radius: 10px;
+    background-color: white;
+    position: absolute;
+    bottom: 2vh;
+    width: 60%;    
+}
+
+.text--field {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    height: 100%;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+}
+
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.emoji-opcao {
+    font-size: 20px;
+    margin-left: 10px;  
+    transition: transform 0.2s ease;  
+}
+
+.emoji-opcao:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.emojis-rection {
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.area-emojis {
+    display: flex;
+    gap: 5px;
+}
+
+
+
+@keyframes fade-in{
+    from {
+        opacity: 0;
+        transform: translate(10px);
+    }
+    to {
+        opacity: 1; 
+        transform: translate(0);
+    }
+}
+
+.fade-in{
+    animation: fade-in 0.5s ease-in-out
+}

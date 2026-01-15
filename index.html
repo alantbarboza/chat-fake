@@ -1,0 +1,86 @@
+<html>
+    <head>
+        <title>CHAT FAK</title>
+        <link rel="stylesheet" href="./src/assets/css/ui--kit.css" />
+        <link rel="stylesheet" href="./src/assets/css/style.css" />
+        <script src="./src/script/script.js"></script>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/png" href="./src/assets/icons/verified.svg" />
+    </head>
+
+    <body>
+
+        <div class="flex flex--direction--row container">
+            <div class="flex flex--direction--column flex--1 left--bar">
+                
+                <div class="flex flex--direction--row menu">
+                    <div class="flex justify--content--center align--items--center flex--1">
+                        <img src="./src/assets/icons/menu.svg" />
+                    </div>
+
+                    <div class="flex justify--content--center align--items--center flex--5 search">
+                        <div class="flex align--items--center background--light--grey div--search">
+                            <img src="./src/assets/icons/search.svg" />
+                            <input type="search" placeholder="Buscar contato" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex--direction--column div--contacts">
+                    <div class="flex area--contact">
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex--direction--column align--items--start flex--3-5">
+                <div class="flex flex--direction--row align--items--center side--bar">
+                    <div class="flex flex--direction--row align--items--center justify--content--center flex--1">
+                        <img src="./src/assets/images/chat--gram.png" width="40" class="contact--photo" />
+                    </div>
+
+                    <div class="flex flex--direction--column flex--13">
+                        <div class="contact--name"></div>
+                        <div class="contact--status"></div>
+                    </div>
+
+                    <div class="flex flex--direction--row flex--3 justify--content--end align--items--center div--sidebar--icons">
+                        <div class="flex justify--content--center align--items--center flex--5 search">
+                            <div class="flex align--items--center background--light--grey div--search">
+                                <img src="./src/assets/icons/search.svg" />
+                                <input type="search" placeholder="Buscar Mensagem" id="search-message" />
+                            </div>
+                        </div>
+                        <img src="./src/assets/icons/phone.svg" />
+                        <img src="./src/assets/icons/more.svg" />
+                    </div>
+                </div>
+
+                <div class="flex flex--direction--row background--messages">
+                    <div class="flex flex--direction--column div--container--messages width--100">
+                        <div class="flex flex--direction--column flex--6 justify--content--end width--100">
+                            <div class="flex flex--direction--column align--items--center justify--content--center width--100 div--messages">
+                                
+                            </div>
+                        </div>
+
+                        <div class="flex flex--direction--row align--items--center flex--1">
+                            <div class="flex flex--direction--row div--text--field">
+
+                                <div class=" flex justify--content--center align--items--center flex--1">
+                                </div>
+
+                                <div class="flex--13">
+                                    <input id="inputMensagem" type="text" class="text--field" />
+                                </div>
+
+                                <div class="flex justify--content--center align--items--center flex--1">
+                                    <img src="./src/assets/icons/send.svg" class="cursor--pointer" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
