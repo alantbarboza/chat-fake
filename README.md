@@ -2,6 +2,9 @@
 
 O Chat Fake é uma simulação de um aplicativo de mensagens.
 
+<img width="1366" height="605" alt="image" src="https://github.com/user-attachments/assets/bdddc30c-fba6-460d-b8dc-e17e6a62233e" />
+
+
 ## O que tem aqui
 
 - **Lista de contatos**: acesse todos os contatos.
@@ -43,3 +46,4 @@ chat/
 - HTML5
 - CSS3
 - JavaScript puro
+
